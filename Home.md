@@ -29,5 +29,9 @@ This guide provides instructions on how to replace a cracked or damaged LCD scre
 
 * When you replace the cover, there is a snap about even with the flash window that must also be attached (one of three that secure the back cover to the midframe). Qi (wireless) charging may not work if this isn't secure. Apply gentle but firm pressure over the "S" in "Nexus" and slide your thumb up towards the top, and the snap will engage.
 
-
-
+## See a video for reference
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=C2e-D_3UNEs">
+         <img src="https://img.youtube.com/vi/C2e-D_3UNEs/0.jpg" style="width:100%;">
+      </a>
+</div>
